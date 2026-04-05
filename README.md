@@ -11,7 +11,7 @@ Tools: QGIS
 
 This portfolio presents selected projects in environmental data analysis, GIS, and visualisation, with a focus on socio-environmental systems, climate policy, and spatial dynamics.
 
-## 🌍 Projects
+## Projects
 
 ### 1. Climate Policy Dashboard
 **Description:**  
@@ -35,8 +35,6 @@ Python (pandas, Plotly), Jupyter Notebook
 - Interactive HTML dashboard  
 - Reproducible analysis notebook  
 
----
-
 ### 2. GIS Transport Systems Analysis (Georgia)
 **Description:**  
 Spatial analysis of transport systems and regional accessibility in Georgia, based on road networks and geographic distribution of settlements.
@@ -59,7 +57,6 @@ QGIS, OpenStreetMap data
 - High-resolution maps (PNG/PDF)
 - Analytical summary report
 
----
 
 ### 3. Stakeholder Network in Climate Governance
 **Description:**  
@@ -82,8 +79,6 @@ Gephi / Python (NetworkX)
 - Network visualisations (graphs)
 - Short analytical description
 
----
-
 ### 4. Land Use and Environmental Change Analysis
 **Description:**  
 Exploration of land use dynamics and environmental change over time using spatial datasets.
@@ -104,16 +99,12 @@ QGIS, remote sensing datasets (if available)
 - Comparative maps
 - Visual summaries
 
----
-
-## 🧠 Skills Demonstrated
+## Skills Demonstrated
 - Data visualisation and dashboard development  
 - Spatial analysis and GIS mapping  
 - Environmental and climate data interpretation  
 - Stakeholder and network analysis  
 - Communication of complex systems through visual tools  
 
----
-
-## 🔗 Notes
+## Notes
 All projects are designed to demonstrate applied skills in environmental data analysis and visualisation, with relevance to science–policy interfaces and interdisciplinary research contexts.
